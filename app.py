@@ -18,7 +18,7 @@ def inject_static_files():
 # Initialize the LLM for the Assistant
 def initialize_agent(level):
     llm = ChatGroq(
-        groq_api_key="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",
+        groq_api_key="",
         model_name="llama3-70b-8192",
     )
     role_description = (
