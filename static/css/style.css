@@ -1,0 +1,41 @@
+/* Chat Message Styling */
+.chat-message {
+    border-radius: 8px;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.chat-message.user {
+    background-color: #cfe8ff;
+    text-align: right;
+}
+
+
+.chat-message.assistant {
+    background-color: #e2e2e2;
+    text-align: left;
+}
+
+/* Input Area */
+.fixed-bottom {
+    background-color: #f8f9fa;
+    padding: 10px;
+    box-shadow: 0px -1px 5px rgba(0, 0, 0, 0.1);
+    border-top: 1px solid #ddd;
+}
+
+/* Sidebar Styling */
+.sidebar .sidebar-content {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.sidebar .sidebar-content > div {
+    flex: 1;
+}
+
+.sidebar .sidebar-content > div:last-child {
+    margin-top: auto;
+}
